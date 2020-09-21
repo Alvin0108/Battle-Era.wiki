@@ -8,4 +8,13 @@ To enter the game, the player must select a server, referred to in-game as a rea
 * Normal - Its designed for pure PVE player who don't want to involved himself into PVP, in this server features that relate to PVP will be disable.
 * PVP - Its designed for player who prefer PVP over PVE. You can fight with other players in different factions.
 
-To create a new character, in keeping with the storyline players must choose between the opposing factions of the Elf, Humans, Orcs and Undead. Players must select the class for the character, with choices such as warriors, hunter, and rogue available.
+To create a new character, in keeping with the storyline players must choose between the opposing factions of the Elf, Humans, Orcs and Undead. Players must select the class for the character, with choices such as warriors, hunter, and rogue available. There are overall 3 role for this game which is Damage Dealer, Healer and Tank.
+
+
+## Gameplay
+
+Same as other MMORPG, Battle-Area characters have level. Players would start at level 1 and level up to level 50. The characters also equipped with gear that suit for their classes. There are multiple methods for players to level up their characters or grinding gears such as questing or killing monster. Quests usually reward the player with some combination of experience points, items, gears, and in-game money. Quests allow characters to gain access to new skills and abilities, as well as the ability to explore new areas. It is through quests that much of the game's story is told, both through the quest's text and through scripted NPC actions. You can also level up by doing dungeon, but you cannot do it alone.
+
+While a character can be played on its own, players can group with others to tackle more challenging content. For example, in order to do a dungeon, you need a group of at least 5 people including minimum 1 tank and 1 healer. There are multiple Boss inside a dungeon, the group need to killed all the boss in order to complete the dungeon. The bosses in the dungeon will drop its loot when killed, the gears dropped from boss are more rewarding compare to questing. But in order to kill the boss, the group need to follow multiple mechanics to prevent wiping.
+
+Battle-Era consists a variety of mechanisms for player versus player (PvP) play. In PVP realm, all other factions players would mark as attackable target. If you killed player from another faction, you would gain honor points, which you can exchange to it with the PVP vendor in your factions for some gears. The gears bought from the PVP vendor is as reward as the gears dropped from the dungeon boss. 

@@ -39,7 +39,14 @@ To create a new character, in keeping with the storyline players must choose bet
 
 ## 4. Description User Interface
 
-
+### Main Menu Screen
+The first screen is what the player will see when starting the game. They need to login with their email and password.
+### Graphical User Interface 1 (quest)
+This will show the quest that the players have to do. Quests often fall into several types, such as kill quests, combo quests and sign up quests. Some of those quest can be done with group of players in order to gain a reward. Rewards may include loot such as items or coins, access to new level locations or areas, player’s experience in order to learn new skills and abilities. 
+### Graphical User Interface 2 (pve area)
+The player is getting on a mission. The player can use the skill to complete the mission and use the map to know where to find the enemies. After completing the mission, the player will gain some loot such as coins, weapons or experiences.
+### Graphical User Interface 3 (pvp area)
+The player is fighting with other players. In this PVP mode, player need to find a group of five to fight with another team of player. The winner will get some rewards such as weapons, coins or experience.
 
 
 ## 5. Gameplay

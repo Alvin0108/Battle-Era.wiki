@@ -29,11 +29,11 @@ To create a new character, in keeping with the storyline players must choose bet
 ## 3. Game Screens
 ### Main Menu Screen
 [[images/mainmenu.jpg]]
-### Graphical User Interface 1
+### Graphical User Interface 1 (quest)
 [[images/quest.png]]
-### Graphical User Interface 2
+### Graphical User Interface 2 (pve area)
 [[images/normal.jpg]]
-### Graphical User Interface 3
+### Graphical User Interface 3 (pvp area)
 [[images/pvp.jpg]]
 
 

@@ -1,6 +1,7 @@
 # Battle-Era
 
-## 1. Team 
+## 1. Team and Title Details
+### Battle-Era (MMORPG game)
 1. Alvin Chua Khai Chuen (101215795)
 
 [[images/Alvin.jpeg]]

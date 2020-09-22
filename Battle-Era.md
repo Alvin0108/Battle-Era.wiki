@@ -2,13 +2,14 @@
 
 ## 1. Team 
 1. Alvin Chua Khai Chuen (101215795)
+
 [[images/Alvin.jpeg]]
 
 2. Chen Jun Xue (101214763)
-[[images/chen.jpeg]]
+[[images/chen.jpg]]
 
 3. Tay Yuan Long (101219946)
-[[images/tay.jpeg]]
+[[images/tay.jpg]]
 
 
 ## 2. Overview

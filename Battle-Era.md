@@ -24,3 +24,6 @@ Same as other MMORPG, Battle-Area characters have level. Players would start at 
 While a character can be played on its own, players can group with others to tackle more challenging content. For example, in order to do a dungeon, you need a group of at least 5 people including minimum 1 tank and 1 healer. There are multiple Boss inside a dungeon, the group need to killed all the boss in order to complete the dungeon. The bosses in the dungeon will drop its loot when killed, the gears dropped from boss are more rewarding compare to questing. But in order to kill the boss, the group need to follow multiple mechanics to prevent wiping.
 
 Battle-Era consists a variety of mechanisms for player versus player (PvP) play. In PVP realm, all other factions players would mark as attackable target. If you killed player from another faction, you would gain honor points, which you can exchange to it with the PVP vendor in your factions for some gears. The gears bought from the PVP vendor is as reward as the gears dropped from the dungeon boss. 
+
+
+## Assets:

@@ -35,4 +35,9 @@ While a character can be played on its own, players can group with others to tac
 Battle-Era consists a variety of mechanisms for player versus player (PvP) play. In PVP realm, all other factions players would mark as attackable target. If you killed player from another faction, you would gain honor points, which you can exchange to it with the PVP vendor in your factions for some gears. The gears bought from the PVP vendor is as reward as the gears dropped from the dungeon boss. 
 
 
-## 6. Assets:
+## 6. Assets for Battle-Era (images & sounds):
+### Images
+[[images/fighting.jpeg]]
+[[images/loading_page.jpeg]]
+
+### Sounds

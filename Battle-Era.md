@@ -26,6 +26,17 @@ To enter the game, the player must select a server, referred to in-game as a rea
 To create a new character, in keeping with the storyline players must choose between the opposing factions of the Elf, Humans, Orcs and Undead. Players must select the class for the character, with choices such as warriors, hunter, and rogue available. There are overall 3 role for this game which is Damage Dealer, Healer and Tank.
 
 
+## 3.Images
+
+[[images/mainmenu.jpg]]
+
+[[images/quest.jpg]]
+
+[[images/normal.jpg]]
+
+[[images/pvp.jpg]]
+
+
 ## 3. Gameplay
 
 Same as other MMORPG, Battle-Area characters have level. Players would start at level 1 and level up to level 50. The characters also equipped with gear that suit for their classes. There are multiple methods for players to level up their characters or grinding gears such as questing or killing monster. Quests usually reward the player with some combination of experience points, items, gears, and in-game money. Quests allow characters to gain access to new skills and abilities, as well as the ability to explore new areas. It is through quests that much of the game's story is told, both through the quest's text and through scripted NPC actions. You can also level up by doing dungeon, but you cannot do it alone.

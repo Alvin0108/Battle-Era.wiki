@@ -2,6 +2,8 @@
 
 ## 1. Team 
 1. Alvin Chua Khai Chuen (101215795)
+[[images/Alvin.jpg]]
+
 2. Chen Jun Xue (101214763)
 3. Tay Yuan Long (101219946)
 
@@ -26,4 +28,4 @@ While a character can be played on its own, players can group with others to tac
 Battle-Era consists a variety of mechanisms for player versus player (PvP) play. In PVP realm, all other factions players would mark as attackable target. If you killed player from another faction, you would gain honor points, which you can exchange to it with the PVP vendor in your factions for some gears. The gears bought from the PVP vendor is as reward as the gears dropped from the dungeon boss. 
 
 
-## Assets:
+## 6. Assets:

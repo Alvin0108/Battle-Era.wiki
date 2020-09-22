@@ -26,14 +26,14 @@ To enter the game, the player must select a server, referred to in-game as a rea
 To create a new character, in keeping with the storyline players must choose between the opposing factions of the Elf, Humans, Orcs and Undead. Players must select the class for the character, with choices such as warriors, hunter, and rogue available. There are overall 3 role for this game which is Damage Dealer, Healer and Tank.
 
 
-## 3.Images
-
+## 3. Graphical User Interface
+### Main Menu Screen
 [[images/mainmenu.jpg]]
-
-[[images/quest.jpg]]
-
+### Graphical User Interface 1
+[[images/quest.png]]
+### Graphical User Interface 2
 [[images/normal.jpg]]
-
+### Graphical User Interface 3
 [[images/pvp.jpg]]
 
 

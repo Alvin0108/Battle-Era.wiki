@@ -6,9 +6,11 @@
 [[images/Alvin.jpeg]]
 
 2. Chen Jun Xue (101214763)
+
 [[images/chen.jpg]]
 
 3. Tay Yuan Long (101219946)
+
 [[images/tay.jpg]]
 
 

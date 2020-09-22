@@ -37,7 +37,6 @@ Battle-Era consists a variety of mechanisms for player versus player (PvP) play.
 
 ## 6. Assets for Battle-Era (images & sounds):
 ### Images
-[[images/fighting.jpg]]
-[[images/loading_page.jpg]]
+`loading-page`
 
 ### Sounds

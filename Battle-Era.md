@@ -1,6 +1,12 @@
 # Battle-Era
 
-## Overview
+## 1. Team 
+1. Alvin Chua Khai Chuen (101215795)
+2. Chen Jun Xue (101214763)
+3. Tay Yuan Long (101219946)
+
+
+## 2. Overview
 
 Battle-Era is a massively multiplayer online role-playing game (MMORPG) released in 2010 by Sucker Kick Entertainment. As with other MMORPGs, players control a character avatar within a game world in third-person view, exploring the landscape, fighting various monsters, completing quests, and interacting with non-player characters (NPCs) or other players. Battle-era requires the player to pay for a subscription by using a credit or debit card.
 
@@ -11,7 +17,7 @@ To enter the game, the player must select a server, referred to in-game as a rea
 To create a new character, in keeping with the storyline players must choose between the opposing factions of the Elf, Humans, Orcs and Undead. Players must select the class for the character, with choices such as warriors, hunter, and rogue available. There are overall 3 role for this game which is Damage Dealer, Healer and Tank.
 
 
-## Gameplay
+## 3. Gameplay
 
 Same as other MMORPG, Battle-Area characters have level. Players would start at level 1 and level up to level 50. The characters also equipped with gear that suit for their classes. There are multiple methods for players to level up their characters or grinding gears such as questing or killing monster. Quests usually reward the player with some combination of experience points, items, gears, and in-game money. Quests allow characters to gain access to new skills and abilities, as well as the ability to explore new areas. It is through quests that much of the game's story is told, both through the quest's text and through scripted NPC actions. You can also level up by doing dungeon, but you cannot do it alone.
 

@@ -37,7 +37,7 @@ To create a new character, in keeping with the storyline players must choose bet
 [[images/pvp.jpg]]
 
 
-## 3. Gameplay
+## 5. Gameplay
 
 Same as other MMORPG, Battle-Area characters have level. Players would start at level 1 and level up to level 50. The characters also equipped with gear that suit for their classes. There are multiple methods for players to level up their characters or grinding gears such as questing or killing monster. Quests usually reward the player with some combination of experience points, items, gears, and in-game money. Quests allow characters to gain access to new skills and abilities, as well as the ability to explore new areas. It is through quests that much of the game's story is told, both through the quest's text and through scripted NPC actions. You can also level up by doing dungeon, but you cannot do it alone.
 
